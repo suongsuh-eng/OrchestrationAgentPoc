@@ -1,0 +1,7 @@
+{
+  "venvPath": "python-adk-engine",
+  "venv": ".venv",
+  "extraPaths": [
+    "python-adk-engine"
+  ]
+}

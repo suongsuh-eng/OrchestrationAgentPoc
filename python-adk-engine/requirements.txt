@@ -1,0 +1,13 @@
+# Google ADK 2.0 + GenAI
+google-adk>=1.0.0
+google-genai>=1.0.0
+
+# FastAPI Web Server
+fastapi>=0.111.0
+uvicorn[standard]>=0.29.0
+
+# Data Validation
+pydantic>=2.7.0
+
+# SQLite is stdlib — no extra dependency needed
+# python 3.11+

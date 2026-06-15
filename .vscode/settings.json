@@ -1,0 +1,9 @@
+{
+  "python.defaultInterpreterPath": "${workspaceFolder}/python-adk-engine/.venv/bin/python",
+  "python.analysis.extraPaths": [
+    "${workspaceFolder}/python-adk-engine"
+  ],
+  "python.autoComplete.extraPaths": [
+    "${workspaceFolder}/python-adk-engine"
+  ]
+}
